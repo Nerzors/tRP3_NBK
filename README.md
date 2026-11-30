@@ -150,7 +150,7 @@ Translations are very welcome - open a PR against `locale/locale.<locale>.lua`.
 - Core Only: <https://addons.wago.io/addons/nerzorsblacklistkeepercore>
 
 **Official Website**
-- <https://nbk.nerzors.com/en/>
+- <https://blacklistkeeper.com/en/>
 
 <br/>
 
