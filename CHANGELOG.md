@@ -15,6 +15,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 > [!CAUTION]
 > **Requires** [NBK](https://nbk.nerzors.com/en/) version *2.3.0* or *higher*
 
+## [1.1.3] - 2026-12-21
+
+### Fixed
+- NBK 3.0: the stars of remembered players show again. They ship with this addon now and no longer depend on NBK's folders.
+- NBK 3.0: NBK's own reasons show in your language again instead of English.
+- NBK 3.0: the icon in the addon list is back.
+
+## [1.1.2] - 2026-11-27
+
 ### Fixed
 - Stars should also be displayed.
 

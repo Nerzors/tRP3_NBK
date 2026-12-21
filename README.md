@@ -140,12 +140,12 @@ Translations are very welcome - open a PR against `locale/locale.<locale>.lua`.
 > **Requires** NBK version *2.3.0* or *higher*
 
 **CurseForge**
-> Retail / Forever (1.60.x) / Classic Era (1.15.8) / Classic MoP (5.5.4)
+> Retail (12.x) / Forever (1.60.x) / Classic Era (1.15.8) / Classic MoP (5.5.4)
 - All-in-One: <https://www.curseforge.com/wow/addons/nerzorsblacklistkeeper>
 - Core Only <https://www.curseforge.com/wow/addons/nerzorsblacklistkeepercore>
 
 **Wago.io**
-> Retail / Forever (1.60.x) / Classic Era (1.15.8) / Classic MoP (5.5.4)
+> Retail (12.x) / Forever (1.60.x) / Classic Era (1.15.8) / Classic MoP (5.5.4)
 - All-in-One: <https://addons.wago.io/addons/nerzorsblacklistkeeper>
 - Core Only: <https://addons.wago.io/addons/nerzorsblacklistkeepercore>
 

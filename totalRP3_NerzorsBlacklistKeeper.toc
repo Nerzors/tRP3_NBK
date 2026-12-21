@@ -3,13 +3,13 @@
 ## Notes: Allows Total RP 3 to show NerzorsBlacklistKeeper information on the tooltip.
 ## Notes-deDE: Lässt Total RP 3 NerzorsBlacklistKeeper-Informationen im Tooltip anzeigen.
 ## Author: Veplo
-## Version: 1.1.1
+## Version: 1.1.3
 ## DefaultState: enabled
 ## Group: totalRP3
 ## Dependencies: NerzorsBlacklistKeeper
 ## RequiredDeps: totalRP3, NerzorsBlacklistKeeper
 ## SavedVariables: totalRP3_NBK_DB
-## IconTexture: Interface\AddOns\NerzorsBlacklistKeeper_Data\Textures\NerzorsBlacklistKeeper_Midnight_Logo
+## IconTexture: Interface\AddOns\NerzorsBlacklistKeeper\Media\Brand\Logo
 
 ## Category: Roleplay
 ## Category-enUS: Roleplay

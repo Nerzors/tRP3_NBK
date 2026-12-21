@@ -9,7 +9,7 @@ Requires both Total RP 3 and NerzorsBlacklistKeeper.
   https://github.com/Nerzors/NerzorsBlacklistKeeper | Requires version 2.3.0 or higher
 
 Author: Veplo (Discord: Veplo | https://github.com/Veplo-ops)
-Support: nbk.Nerzors.com/en/feedback
+Support: BlacklistKeeper.com/en/feedback
 Copyright by Nerzors.DE
 ============================================================
 ]]--
@@ -29,10 +29,12 @@ local DIM_HEX          = "888c99"
 local MUTE_HEX         = "ff9955"
 local GREEN_HEX        = "5cb85c"
 
--- Remember Me star icons, shipped with NBK (NerzorsBlacklistKeeper_Data).
-local STAR_DIR   = "Interface\\AddOns\\NerzorsBlacklistKeeper_Data\\Textures\\icons\\ratings\\"
-local STAR       = "|T" .. STAR_DIR .. "star.png:14:14:0:0|t"
-local STAR_EMPTY = "|T" .. STAR_DIR .. "star_empty.png:14:14:0:0|t"
+-- Remember Me star icons. They ship with this addon: NBK 3.0 has no
+-- NerzorsBlacklistKeeper_Data folder any more. White pictures, tinted gold here.
+local STAR_FORMAT = "|TInterface\\AddOns\\" .. ADDON_NAME
+    .. "\\textures\\%s.png:14:14:0:0:64:64:0:64:0:64:240:192:74|t"
+local STAR        = STAR_FORMAT:format("star")
+local STAR_EMPTY  = STAR_FORMAT:format("star-empty")
 
 local function ratingStars(n)
     n = math.max(0, math.min(5, tonumber(n) or 0))
@@ -213,8 +215,13 @@ function TRP3NBK_Frame.Init()
         if cfg(TRP3NBK_Frame.Config.SHOW_REASON) then
             local reason = entry.reason
             local NBK = _G.NBK
-            if reason and reason ~= "" and NBK and NBK.ReasonText then
-                reason = NBK:ReasonText(reason)
+            -- Built-in reasons are saved in English, NBK translates them
+            if reason and reason ~= "" and NBK then
+                if NBK.Reasons and NBK.Reasons.Text then      -- NBK 3.0 and later
+                    reason = NBK.Reasons.Text(reason)
+                elseif NBK.ReasonText then                    -- NBK 2
+                    reason = NBK:ReasonText(reason)
+                end
             end
             if not reason or reason == "" then reason = L.NO_REASON end
             addLine(color(DIM_HEX, L.REASON .. ":") .. " " .. reason,
